@@ -1,0 +1,8 @@
+{
+  "category": "ai",
+  "name": "sales-call-insight-analyzer",
+  "title": "Sales Call Insight Analyzer",
+  "description": "Summarizes sales call notes and highlights follow-up items.",
+  "stack": "Python, NLP, pandas, Gradio",
+  "kind": "python"
+}
